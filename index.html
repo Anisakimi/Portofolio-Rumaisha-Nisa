@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <style>
+    /* ===== BASE ===== */
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #0a0d24, #1b1f3b);
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+
+    /* ===== NAVBAR ===== */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      padding: 20px 40px;
+      backdrop-filter: blur(10px);
+      background: rgba(10, 13, 36, 0.3);
+      z-index: 10;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    nav a {
+      color: #c6caff;
+      text-decoration: none;
+      margin-left: 25px;
+      margin-right: 25px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #8f7bff;
+    }
+
+    /* ===== HERO ===== */
+    header {
+      padding: 150px 20px 120px 20px;
+      text-align: center;
+      animation: fadeIn 1.5s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    header h1 {
+      font-size: 3.5rem;
+      margin-bottom: 10px;
+      background: linear-gradient(90deg, #6b5bff, #9d4dff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.8;
+    }
+
+    /* ===== SECTIONS ===== */
+    section {
+      padding: 100px 20px;
+      max-width: 1100px;
+      margin: auto;
+      text-align: center;
+      animation: fadeUp 1s ease;
+    }
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 25px;
+      color: #9aa5ff;
+      border-left: none;
+      padding-left: 0;
+      margin-left: 0;
+      display: inline-block;
+      text-align: center;
+    }
+
+    /* ===== CARD STYLE ===== */
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(6px);
+      transition: 0.4s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 25px rgba(140, 92, 255, 0.7);
+    }
+
+    /* ===== GRID ===== */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      margin-top: 20px;
+    }
+
+    /* ===== CONTACT ===== */
+    .contact-card {
+      text-align: center;
+      padding: 30px;
+    }
+    .contact-card a {
+      color: #9aa5ff;
+      text-decoration: none;
+    }
+
+    /* ===== ANIMATIONS ===== */
+    @keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
+    @keyframes fadeUp { from {opacity: 0; transform: translateY(40px);} to {opacity: 1; transform: translateY(0);} }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">MyPortfolio</div>
+    <div>
+      <a href="#about">About</a>
+      <a href="#organization">Organisasi</a>
+      <a href="#skills">Keahlian</a>
+      <a href="#portfolio">Portofolio</a>
+      <a href="#contact">Kontak</a>
+    </div>
+  </nav>
+
+  <header>
+    <div style="display: flex; justify-content: center; align-items: center; gap: 50px; flex-wrap: wrap;">
+
+      <!-- TEXT AREA -->
+      <div style="max-width: 600px; text-align: left;">
+        <h1>Rumaisha Nisa            
+          As-Sulaim</h1>
+        <p style="margin-top: 5px; font-size: 1.1rem; opacity: 0.9; line-height: 1.6;">
+          Saya merupakan pelajar SMK Negeri 11 Semarang jurusan GIM. 
+          Saya memiliki minat  dalam desain antarmuka (UI/UX) serta 
+          pembuatan aset gim. Selain itu, saya memiliki kelebihan dalam 
+          bekerja sama dalam tim dengan baik dan memiliki kemampuan 
+          public speaking yang baik, sehingga dapat berkontribusi secara 
+          efektif.
+        </p>
+      </div>
+
+      <!-- PHOTO AREA -->
+      <div>
+        <div style="width: 170px; height: 170px; border-radius: 50%; background: rgba(255,255,255,0.1); border: 3px solid #8f7bff; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+          <img src="ce976137-8453-44f4-a902-6d8f863b992b.jfif" alt="Foto Profil" style="width: 100%; height: 100%; object-fit: cover;" />
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>Pengenalan Diri</h2>
+    <div class="card">
+      <p>
+        Saya merupakan pelajar SMK Negeri 11 Semarang jurusan GIM. 
+        Saya memiliki minat  dalam desain antarmuka (UI/UX) serta 
+        pembuatan aset gim. Selain itu, saya memiliki kelebihan dalam 
+        bekerja sama dalam tim dengan baik dan memiliki kemampuan public 
+        speaking yang baik, sehingga dapat berkontribusi secara efektif.
+      </p>
+    </div>
+  </section>
+
+  <section id="organization">
+    <h2>Organisasi</h2>
+    <div class="card">
+      <ul>
+        <li>• Organisasi Kampus A – Staff IT</li>
+        <li>• Komunitas B – Creative Design</li>
+        <li>• Volunteer C – Documentation Team</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Keahlian</h2>
+    <div class="grid">
+      <div class="card">Adobe Ilusstator</div>
+      <div class="card">Clip Studio</div>
+      <div class="card">UI/UX Design</div>
+      <div class="card">Canva</div>
+      <div class="card">React (Basic)</div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <h2>Portofolio</h2>
+    <div class="grid">
+      <div class="card">Proyek 1</div>
+      <div class="card">Proyek 2</div>
+      <div class="card">Proyek 3</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Person</h2>
+    <div class="card contact-card">
+      <p>Email: <a href="mailto:kamu@gmail.com">kamu@gmail.com</a></p>
+      <p>Instagram: <a>@usernamekamu</a></p>
+      <p>WhatsApp: <a>+62xxxxxx</a></p>
+    </div>
+  </section>
+
+</body>
+</html>
